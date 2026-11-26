@@ -1,5 +1,13 @@
 export const images = [
   {
+    src: "/images/wg-kirbs-glasses.jpeg",
+    alt: "Kirby's glasses resting on a copy of Whispering Gallery (Photo Credit Kirby)",
+  },
+  {
+    src: "/images/leigh-dani-mtp.jpeg",
+    alt: "Signing Whispering Gallery with Leigh Nash at Meet the Presses (Photo Credit Kirby)",
+  },
+  {
     src: "/images/launch-flyer.jpg",
     alt: "Flyer for Whispering Gallery book launch party at the plumb, Toronto, 21 November 2026",
   },
